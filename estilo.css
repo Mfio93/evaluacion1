@@ -1,0 +1,129 @@
+*{
+    margin: 8px;
+    padding: 8px;
+    box-sizing: border-box;
+    background-image: url(imagenes/fondo.jpg);
+    font-family:Arial, Helvetica, sans-serif;
+     font-size: 17px;
+    ---color1:#E44D26;
+    ---color2:#0070BA;
+    ---color3:#63A714;
+    ---color4:#00ADF1;
+
+}
+#contenedor{
+    width: 90%;
+    border: 2px solid rgba(71, 71, 73, 0.287);
+    margin:  25px auto;
+}
+#cabecera img{
+    width: 160px;
+    border-radius: 90px;
+}
+#cabecera h3{
+    color: #00ADF1;
+    background: white;
+    text-shadow: 2px 4px 3px rgb(173, 173, 173) ;
+    font-size: 25px;
+    margin: 20px 50px 20px;
+}
+#cabecera{
+    display: flex; /*permite manipular los elementos que estan dentro del contenedor*/
+    flex-direction: row; /*se aplica por defecto*/
+    justify-content: space-between;/*alineacion horizontal, permite que los hijos se alineen dentro del padre.*/;
+    align-items: center;
+    flex-wrap: wrap;/*se ajusten de acuerdo al tamaño*/
+    margin: 10px;
+    padding: 10px;
+}
+
+#contenedor h1{
+    text-decoration: underline;
+    font-style: oblique;
+    
+}
+#Informacion p{
+    line-height: 1.5; /*espacio entre linea*/
+    text-align: left;
+}
+#contenidos1{
+    display: flex; /*permite alinear los elementos uno al costado del otro*/
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 5px;
+    padding: 5px;
+    border: 3px solid rgba(46, 45, 45, 0.916);
+    text-align: left;
+}
+.HTML{
+    border: 2px solid rgba(119, 119, 122, 0.674);
+    width: 40%;
+}
+.HTML h2{
+    text-align: center;
+    color: white;
+    background:var(---color1);
+    margin: auto;
+}
+.HTML img{
+   width: 70%;
+    display: block;
+    margin: auto;
+    padding: 30px 10px 10px 10px;
+
+}
+.CSS{
+    border: 2px solid rgba(119, 119, 122, 0.674);
+    width: 40%;
+
+}
+.CSS h2{
+    text-align: center;
+    color: white;
+    background:var(---color2);
+    margin: auto;
+}
+.CSS img{
+    width: 70%;
+    display: block;
+    margin: auto;
+    padding: 70px 10px 10px 10px;
+}
+.JavaScript{
+    border: 2px solid rgba(119, 119, 122, 0.674);
+    width: 40%;
+}
+.JavaScript h2{
+    text-align: center;
+    color: white;
+    background:var(---color3);
+    margin: auto;
+}
+.JavaScript img{
+    width: 70%;
+    display: block;
+    margin: auto;
+    padding: 60px 10px 10px 10px;
+}
+#contenidos2{
+    display: flex; /*permite alinear los elementos uno al costado del otro*/
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 5px;
+    padding: 5px;
+    border: 3px solid rgba(46, 45, 45, 0.916);
+    text-align: left;
+}
+#Casas img{
+    width: 40%;
+    display: block;
+    margin: auto;
+    box-shadow: 10px 15px 18px rgb(107, 105, 105);
+}
+#Pie p{
+    font-style: oblique;
+    text-align: center;
+    color: #323333;
+    background: white;
+    box-shadow: -1px 5px 10px rgb(107, 105, 105);
+}
